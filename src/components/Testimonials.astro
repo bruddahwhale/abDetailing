@@ -1,0 +1,74 @@
+---
+const quotes = [
+  {
+    quote:
+      "I've had my 911 detailed at three different shops in Miami. AB is the only one that doesn't leave holograms under the paint. Worth every dollar, twice over.",
+    author: "Marcus R.",
+    context: "2023 Porsche 911 · Brickell",
+    rating: 5,
+  },
+  {
+    quote:
+      "They drove to my building, set up in the garage, and spent six hours on my Range Rover. I didn't know my leather was supposed to look this good.",
+    author: "Elena V.",
+    context: "Range Rover Sport · Coral Gables",
+    rating: 5,
+  },
+  {
+    quote:
+      "Two years after the ceramic coating, I still pull out of the carwash and water sheets off the hood. This is the second car I've brought them.",
+    author: "David K.",
+    context: "Audi RS6 · South Beach",
+    rating: 5,
+  },
+];
+---
+
+<section class="mt-32 md:mt-56">
+  <div class="mx-auto max-w-[1400px] px-6 md:px-10">
+    <div class="reveal flex items-center gap-3">
+      <span class="inline-block size-1.5 rounded-full bg-ember"></span>
+      <span class="label text-mute">In Their Words · 04</span>
+    </div>
+
+    <!-- Large editorial quote -->
+    <div class="reveal mt-10 border-t border-line pt-12 md:mt-14 md:pt-20">
+      <div class="grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-10">
+        {
+          quotes.map((q, i) => (
+            <figure class="flex flex-col">
+              <div class="flex items-center gap-1 text-ember">
+                {Array.from({ length: q.rating }).map(() => (
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+                    <path d="M7 0l1.9 4.4 4.6.4-3.5 3.1 1.1 4.6L7 10.1 2.9 12.5 4 7.9.5 4.8l4.6-.4L7 0z" />
+                  </svg>
+                ))}
+              </div>
+              <blockquote class="display-serif mt-5 text-2xl font-light leading-[1.25] tracking-tight text-paper md:text-[1.75rem]">
+                <span class="text-ember">"</span>
+                {q.quote}
+                <span class="text-ember">"</span>
+              </blockquote>
+              <figcaption class="mt-auto pt-8">
+                <div class="h-px w-10 bg-ember" />
+                <div class="mt-4 font-medium text-paper">{q.author}</div>
+                <div class="label mt-1 text-mute">{q.context}</div>
+              </figcaption>
+            </figure>
+          ))
+        }
+      </div>
+    </div>
+
+    <!-- Review source strip -->
+    <div class="reveal mt-14 flex flex-wrap items-center justify-between gap-6 border-t border-line pt-8 text-sm text-mute md:mt-20">
+      <span class="label">Verified reviews across</span>
+      <div class="flex flex-wrap items-center gap-6 md:gap-10">
+        <span class="display-serif text-lg text-paper">Google · 4.9</span>
+        <span class="display-serif text-lg text-paper">Yelp · 5.0</span>
+        <span class="display-serif text-lg text-paper">Instagram · 12.4k</span>
+        <span class="display-serif text-lg text-paper">Nextdoor · Favorite</span>
+      </div>
+    </div>
+  </div>
+</section>

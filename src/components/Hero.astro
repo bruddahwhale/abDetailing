@@ -1,0 +1,145 @@
+---
+// Hero — editorial, asymmetric, high-impact
+---
+
+<section id="top" class="relative overflow-hidden pt-32 md:pt-40">
+  <!-- Atmospheric gradient behind hero -->
+  <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+    <div
+      class="absolute -left-[10%] top-[5%] h-[60vh] w-[60vh] rounded-full opacity-[0.18] blur-3xl"
+      style="background: radial-gradient(circle, var(--color-ember) 0%, transparent 70%);"
+    >
+    </div>
+    <div
+      class="absolute right-[-20%] top-[30%] h-[80vh] w-[80vh] rounded-full opacity-[0.08] blur-3xl"
+      style="background: radial-gradient(circle, #3A6EA5 0%, transparent 70%);"
+    >
+    </div>
+  </div>
+
+  <div class="mx-auto max-w-[1400px] px-6 md:px-10">
+    <!-- Kicker -->
+    <div class="rise flex items-center gap-3" style="animation-delay: 50ms">
+      <span class="inline-block size-1.5 rounded-full bg-ember"></span>
+      <span class="label text-mute">Mobile + In‑shop · Greater Miami</span>
+    </div>
+
+    <!-- Asymmetric grid: headline + image card -->
+    <div class="mt-8 grid grid-cols-1 gap-10 md:mt-12 md:grid-cols-12 md:gap-8">
+      <!-- Headline column -->
+      <div class="md:col-span-7 lg:col-span-7">
+        <h1
+          class="display-serif rise text-[clamp(2.75rem,7.2vw,6.75rem)] font-light leading-[0.95] tracking-[-0.035em] text-paper"
+          style="animation-delay: 150ms"
+        >
+          Hand‑finished<br />
+          detailing, built<br />
+          to survive
+          <span class="relative inline-block">
+            <em class="not-italic bg-gradient-to-br from-ember-soft via-ember to-ember-deep bg-clip-text italic text-transparent">
+              Miami heat.
+            </em>
+            <svg
+              class="absolute -bottom-2 left-0 w-full"
+              viewBox="0 0 400 12"
+              fill="none"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M2 8 Q 100 2, 200 6 T 398 4"
+                stroke="var(--color-ember)"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                opacity="0.5"></path>
+            </svg>
+          </span>
+        </h1>
+
+        <p
+          class="rise mt-8 max-w-xl text-lg leading-relaxed text-paper/75 md:text-xl"
+          style="animation-delay: 300ms"
+        >
+          Ceramic coatings, paint correction, and the interior
+          work you won't get at a wash tunnel. Booking roughly
+          one week out — we take on three cars a day, and not
+          one more.
+        </p>
+
+        <div class="rise mt-10 flex flex-wrap items-center gap-4" style="animation-delay: 450ms">
+          <a
+            href="#book"
+            class="group inline-flex items-center gap-3 rounded-full bg-paper px-7 py-4 text-sm font-semibold text-ink transition-all duration-500 hover:bg-ember focus-ember"
+          >
+            Book a detail
+            <svg
+              class="transition-transform duration-500 group-hover:translate-x-1"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a
+            href="#work"
+            class="group inline-flex items-center gap-3 rounded-full border border-line px-7 py-4 text-sm font-medium text-paper transition-all duration-500 hover:border-paper focus-ember"
+          >
+            See recent work
+            <span class="inline-block size-1 rounded-full bg-paper/60 transition-all duration-500 group-hover:bg-ember"></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Image column -->
+      <div class="md:col-span-5 lg:col-span-5">
+        <div class="rise relative" style="animation-delay: 250ms">
+          <!-- Main image -->
+          <div class="edge-glow relative aspect-[4/5] overflow-hidden rounded-[2px] bg-ink-soft md:aspect-[4/5]">
+            <img
+              src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1200&q=80"
+              alt="Detailed dark paint with deep gloss reflection"
+              class="size-full object-cover transition-transform duration-[1200ms] ease-out hover:scale-[1.02]"
+              loading="eager"
+              fetchpriority="high"
+            />
+            <!-- Vignette -->
+            <div
+              class="pointer-events-none absolute inset-0"
+              style="background: linear-gradient(180deg, transparent 50%, rgba(10,11,13,0.55) 100%);"
+            >
+            </div>
+          </div>
+
+          <!-- Floating availability card -->
+          <div
+            class="absolute -bottom-6 -left-6 hidden rounded-lg border border-line bg-ink-soft/90 p-5 shadow-2xl backdrop-blur-md md:block"
+          >
+            <div class="flex items-center gap-3">
+              <span class="relative flex size-2.5">
+                <span
+                  class="absolute inline-flex h-full w-full animate-ping rounded-full bg-ember opacity-75"
+                ></span>
+                <span class="relative inline-flex size-2.5 rounded-full bg-ember"></span>
+              </span>
+              <span class="label text-mute">Booking now</span>
+            </div>
+            <p class="display-serif mt-2 text-xl text-paper">Next slot · Thu, 2:00 PM</p>
+            <p class="mt-0.5 text-xs text-mute">Brickell · Coral Gables · Beach</p>
+          </div>
+
+          <!-- Star badge -->
+          <div
+            class="absolute -right-4 -top-4 hidden rounded-full border border-line bg-ink p-4 text-center md:block"
+          >
+            <div class="display-serif text-2xl font-medium text-paper">4.9</div>
+            <div class="label mt-0.5 text-mute">350+ reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

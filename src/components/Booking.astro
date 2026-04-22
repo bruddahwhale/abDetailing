@@ -1,0 +1,213 @@
+---
+const services = [
+  "Express Wash & Shine — $60",
+  "Interior Revive — $130",
+  "Exterior Polish — $160",
+  "Signature Full Detail — $280",
+  "Paint Correction — from $450",
+  "Ceramic Coating — from $850",
+  "Not sure — please advise",
+];
+---
+
+<section id="book" class="mt-32 md:mt-56">
+  <div class="mx-auto max-w-[1400px] px-6 md:px-10">
+    <div class="reveal flex items-center gap-3">
+      <span class="inline-block size-1.5 rounded-full bg-ember"></span>
+      <span class="label text-mute">Book · 07</span>
+    </div>
+
+    <h2
+      class="reveal display-serif mt-5 max-w-3xl text-[clamp(2.25rem,5.6vw,4.75rem)] font-light leading-[1] tracking-[-0.025em] text-paper"
+    >
+      Let's get on the<br />
+      <em class="not-italic italic text-ember/90">calendar.</em>
+    </h2>
+
+    <div class="mt-14 grid grid-cols-1 gap-10 md:mt-20 md:grid-cols-12 md:gap-16">
+      <!-- Form -->
+      <form
+        class="reveal md:col-span-7"
+        name="booking"
+        method="POST"
+        action="/thanks"
+        novalidate
+      >
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+          <label class="block">
+            <span class="label block text-mute">Your name</span>
+            <input
+              type="text"
+              name="name"
+              required
+              autocomplete="name"
+              class="mt-2 w-full border-0 border-b border-line bg-transparent py-3 text-lg text-paper outline-none transition-colors duration-300 focus:border-ember"
+              placeholder="Jane Carter"
+            />
+          </label>
+          <label class="block">
+            <span class="label block text-mute">Phone</span>
+            <input
+              type="tel"
+              name="phone"
+              required
+              autocomplete="tel"
+              class="mt-2 w-full border-0 border-b border-line bg-transparent py-3 text-lg text-paper outline-none transition-colors duration-300 focus:border-ember"
+              placeholder="(305) 555‑0100"
+            />
+          </label>
+          <label class="block md:col-span-2">
+            <span class="label block text-mute">Email</span>
+            <input
+              type="email"
+              name="email"
+              required
+              autocomplete="email"
+              class="mt-2 w-full border-0 border-b border-line bg-transparent py-3 text-lg text-paper outline-none transition-colors duration-300 focus:border-ember"
+              placeholder="you@domain.com"
+            />
+          </label>
+          <label class="block md:col-span-2">
+            <span class="label block text-mute">Vehicle — year, make, model</span>
+            <input
+              type="text"
+              name="vehicle"
+              required
+              class="mt-2 w-full border-0 border-b border-line bg-transparent py-3 text-lg text-paper outline-none transition-colors duration-300 focus:border-ember"
+              placeholder="2022 Porsche 911 Carrera"
+            />
+          </label>
+          <label class="block">
+            <span class="label block text-mute">Service</span>
+            <div class="relative mt-2">
+              <select
+                name="service"
+                required
+                class="w-full appearance-none border-0 border-b border-line bg-transparent py-3 pr-8 text-lg text-paper outline-none transition-colors duration-300 focus:border-ember"
+              >
+                {services.map((s) => <option value={s}>{s}</option>)}
+              </select>
+              <svg
+                class="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 text-mute"
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M2 4l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </label>
+          <label class="block">
+            <span class="label block text-mute">Preferred date</span>
+            <input
+              type="date"
+              name="date"
+              class="mt-2 w-full border-0 border-b border-line bg-transparent py-3 text-lg text-paper outline-none transition-colors duration-300 focus:border-ember"
+            />
+          </label>
+          <label class="block md:col-span-2">
+            <span class="label block text-mute">Anything we should know?</span>
+            <textarea
+              name="notes"
+              rows="3"
+              class="mt-2 w-full resize-none border-0 border-b border-line bg-transparent py-3 text-lg text-paper outline-none transition-colors duration-300 focus:border-ember"
+              placeholder="Gate code, known problem areas, a bit of context…"
+            ></textarea>
+          </label>
+        </div>
+
+        <div class="mt-10 flex flex-wrap items-center gap-5">
+          <button
+            type="submit"
+            class="group inline-flex items-center gap-3 rounded-full bg-ember px-8 py-4 text-sm font-semibold text-ink transition-all duration-500 hover:bg-ember-soft focus-ember"
+          >
+            Send booking request
+            <svg
+              class="transition-transform duration-500 group-hover:translate-x-1"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <span class="text-xs text-mute">
+            We reply within an hour on business days.
+          </span>
+        </div>
+      </form>
+
+      <!-- Direct contact panel -->
+      <aside class="reveal md:col-span-5">
+        <div class="space-y-10 rounded-sm border border-line bg-ink-soft p-8 md:p-10">
+          <div>
+            <div class="label text-mute">Prefer to talk</div>
+            <a
+              href="tel:+13055550138"
+              class="display-serif mt-2 block text-3xl font-light tracking-tight text-paper transition-colors duration-300 hover:text-ember md:text-4xl"
+            >
+              (305) 555‑0138
+            </a>
+            <p class="mt-1 text-sm text-mute">Text is faster — we answer between jobs.</p>
+          </div>
+
+          <div>
+            <div class="label text-mute">Email</div>
+            <a
+              href="mailto:hello@abdetailing.co"
+              class="mt-2 block text-lg text-paper transition-colors duration-300 hover:text-ember"
+            >
+              hello@abdetailing.co
+            </a>
+          </div>
+
+          <div>
+            <div class="label text-mute">Studio</div>
+            <p class="mt-2 text-base leading-relaxed text-paper">
+              2415 NW 2nd Ave<br />
+              Wynwood, Miami FL 33127
+            </p>
+          </div>
+
+          <div class="border-t border-line pt-6">
+            <div class="label text-mute">Hours</div>
+            <dl class="mt-4 space-y-2 text-sm">
+              <div class="flex justify-between text-paper">
+                <dt>Mon – Fri</dt>
+                <dd class="text-paper/75">8:00 AM – 6:00 PM</dd>
+              </div>
+              <div class="flex justify-between text-paper">
+                <dt>Saturday</dt>
+                <dd class="text-paper/75">9:00 AM – 4:00 PM</dd>
+              </div>
+              <div class="flex justify-between text-paper">
+                <dt>Sunday</dt>
+                <dd class="text-paper/75">By appointment</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="mt-6 rounded-sm border border-line bg-ink-soft/60 p-6">
+          <div class="flex items-center gap-3">
+            <span class="relative flex size-2.5">
+              <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-ember opacity-75"></span>
+              <span class="relative inline-flex size-2.5 rounded-full bg-ember"></span>
+            </span>
+            <span class="label text-mute">Currently taking</span>
+          </div>
+          <p class="mt-3 text-paper">
+            Bookings for the <span class="text-ember">next 2 weeks</span> — ceramic
+            coating slots are limited.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

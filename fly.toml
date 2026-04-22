@@ -1,0 +1,27 @@
+# fly.toml — Fly.io deployment config for AB Detailing
+# Run `fly launch --no-deploy` first if this is your first time, then `fly deploy`.
+
+app = "ab-detailing"
+primary_region = "mia"  # Miami — keep it local
+
+[build]
+  # Uses the Dockerfile in the repo root.
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+  [http_service.concurrency]
+    type = "requests"
+    hard_limit = 250
+    soft_limit = 200
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
+  cpu_kind = "shared"
+  cpus = 1

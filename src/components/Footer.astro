@@ -1,0 +1,66 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="mt-32 border-t border-line md:mt-56">
+  <div class="mx-auto max-w-[1400px] px-6 py-16 md:px-10 md:py-24">
+    <!-- Oversized wordmark -->
+    <div class="display-serif select-none text-[clamp(4rem,18vw,14rem)] font-light leading-[0.9] tracking-[-0.04em] text-paper">
+      AB <em class="not-italic italic text-ember/85">Detailing</em>
+    </div>
+
+    <div class="mt-14 grid grid-cols-2 gap-10 md:mt-20 md:grid-cols-12">
+      <div class="col-span-2 md:col-span-5">
+        <p class="max-w-md text-paper/70">
+          Studio‑grade detailing across greater Miami. Founded by two
+          brothers who couldn't find a shop that treated their own
+          cars the way they wanted to. Now we treat yours.
+        </p>
+      </div>
+
+      <div class="md:col-span-2">
+        <div class="label text-mute">Visit</div>
+        <ul class="mt-4 space-y-2.5 text-paper">
+          <li><a href="#services" class="hover:text-ember">Services</a></li>
+          <li><a href="#process" class="hover:text-ember">Process</a></li>
+          <li><a href="#work" class="hover:text-ember">Work</a></li>
+          <li><a href="#faq" class="hover:text-ember">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-2">
+        <div class="label text-mute">Studio</div>
+        <ul class="mt-4 space-y-2.5 text-paper">
+          <li>
+            <a href="tel:+13055550138" class="hover:text-ember">
+              (305) 555‑0138
+            </a>
+          </li>
+          <li>
+            <a href="mailto:hello@abdetailing.co" class="hover:text-ember">
+              hello@abdetailing.co
+            </a>
+          </li>
+          <li class="text-paper/70">2415 NW 2nd Ave<br />Wynwood, Miami</li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-3">
+        <div class="label text-mute">Follow</div>
+        <ul class="mt-4 space-y-2.5 text-paper">
+          <li><a href="#" class="inline-flex items-center gap-2 hover:text-ember">Instagram <span class="text-mute">· 12.4k</span></a></li>
+          <li><a href="#" class="inline-flex items-center gap-2 hover:text-ember">TikTok <span class="text-mute">· 8.1k</span></a></li>
+          <li><a href="#" class="inline-flex items-center gap-2 hover:text-ember">YouTube <span class="text-mute">· weekly breakdowns</span></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-16 flex flex-col-reverse items-start justify-between gap-4 border-t border-line pt-8 text-sm text-mute md:mt-20 md:flex-row md:items-center">
+      <span>© {year} AB Detailing · All rights reserved</span>
+      <span class="flex items-center gap-2">
+        <span class="inline-block size-1 rounded-full bg-ember"></span>
+        Hand‑built in Miami
+      </span>
+    </div>
+  </div>
+</footer>

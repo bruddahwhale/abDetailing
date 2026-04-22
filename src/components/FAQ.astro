@@ -1,0 +1,79 @@
+---
+const faqs = [
+  {
+    q: "Do you come to me, or do I come to you?",
+    a: "Both. Most clients book mobile — we show up with our own water tank, power, and a canopy for shade. If you'd rather drop off, our Wynwood studio is climate‑controlled with dust‑filtered bays.",
+  },
+  {
+    q: "How long does a detail take?",
+    a: "Express wash: 60–75 minutes. Interior Revive or Exterior Polish: 3–4 hours. Signature Full Detail: a full afternoon (5–6 hours). Paint correction and ceramic coating run 1–3 days depending on paint condition.",
+  },
+  {
+    q: "What's the difference between a ceramic coating and a wax?",
+    a: "Wax lasts 4–8 weeks. A professional ceramic coating bonds chemically to the paint for 3–7 years — it's harder, more hydrophobic, and genuinely UV‑blocking. Important in a city that eats paint alive.",
+  },
+  {
+    q: "Do I need to prep the car before you arrive?",
+    a: "Nope. Remove personal belongings and any car seats you want thoroughly cleaned. We handle the rest, including vacuuming out the spare‑tire well.",
+  },
+  {
+    q: "How far out are you booking?",
+    a: "Typically 5–9 days. We cap at three cars a day to keep quality tight. Ceramic coating appointments get priority scheduling.",
+  },
+  {
+    q: "Payment and cancellation?",
+    a: "Card, cash, Zelle, or Apple Pay. A 20% deposit holds your slot. Free cancellation up to 48 hours before — after that, deposit stays on account for your next booking.",
+  },
+];
+---
+
+<section id="faq" class="mt-32 md:mt-56">
+  <div class="mx-auto max-w-[1400px] px-6 md:px-10">
+    <div class="reveal grid grid-cols-1 items-end gap-8 md:grid-cols-12">
+      <div class="md:col-span-7">
+        <div class="flex items-center gap-3">
+          <span class="inline-block size-1.5 rounded-full bg-ember"></span>
+          <span class="label text-mute">Questions · 06</span>
+        </div>
+        <h2
+          class="display-serif mt-5 text-[clamp(2.25rem,5.6vw,4.75rem)] font-light leading-[1] tracking-[-0.025em] text-paper"
+        >
+          Everything worth<br />
+          <em class="not-italic italic text-ember/90">asking first.</em>
+        </h2>
+      </div>
+      <div class="md:col-span-5 md:text-right">
+        <p class="max-w-md text-paper/70 md:ml-auto">
+          Not here? Text the studio at (305) 555‑0138. We answer
+          between jobs, usually within an hour.
+        </p>
+      </div>
+    </div>
+
+    <div class="reveal mt-14 md:mt-20">
+      {
+        faqs.map((f, i) => (
+          <details class="group border-b border-line transition-colors duration-500 open:border-ember/40">
+            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-7 md:py-9">
+              <div class="flex items-baseline gap-6 md:gap-8">
+                <span class="display-serif shrink-0 text-sm font-light text-ember md:text-base">
+                  0{i + 1}
+                </span>
+                <h3 class="display-serif text-xl font-light leading-tight tracking-tight text-paper md:text-2xl lg:text-3xl">
+                  {f.q}
+                </h3>
+              </div>
+              <span class="relative mt-2 inline-block size-5 shrink-0">
+                <span class="absolute inset-x-0 top-1/2 h-px bg-paper/60" />
+                <span class="absolute inset-y-0 left-1/2 w-px bg-paper/60 transition-transform duration-500 group-open:rotate-90 group-open:scale-0" />
+              </span>
+            </summary>
+            <div class="pb-8 pl-0 pr-6 text-paper/70 md:pb-10 md:pl-16">
+              <p class="max-w-2xl text-base leading-relaxed md:text-lg">{f.a}</p>
+            </div>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>

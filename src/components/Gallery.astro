@@ -1,0 +1,107 @@
+---
+const pieces = [
+  {
+    src: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=80",
+    alt: "Black sports car with mirror-level paint correction",
+    span: "md:col-span-7 md:row-span-2",
+    caption: "Paint correction · 2023 Porsche 911",
+    time: "11 hours",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=80",
+    alt: "Luxury sedan interior after full leather restoration",
+    span: "md:col-span-5",
+    caption: "Leather restoration · Audi RS6",
+    time: "5 hours",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1400&q=80",
+    alt: "Ceramic coating gloss on a dark SUV",
+    span: "md:col-span-5",
+    caption: "Ceramic coating · Range Rover",
+    time: "2 days",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1400&q=80",
+    alt: "White muscle car exterior detail in a shaded bay",
+    span: "md:col-span-4",
+    caption: "Full detail · Mustang GT",
+    time: "6 hours",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1400&q=80",
+    alt: "Classic car polish and wax finish",
+    span: "md:col-span-4",
+    caption: "Hand polish · 1969 Camaro",
+    time: "8 hours",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=80",
+    alt: "Convertible after exterior detail and PPF install",
+    span: "md:col-span-4",
+    caption: "PPF front end · BMW M4",
+    time: "1 day",
+  },
+];
+---
+
+<section id="work" class="mt-32 md:mt-56">
+  <div class="mx-auto max-w-[1400px] px-6 md:px-10">
+    <div class="reveal grid grid-cols-1 items-end gap-8 md:grid-cols-12">
+      <div class="md:col-span-7">
+        <div class="flex items-center gap-3">
+          <span class="inline-block size-1.5 rounded-full bg-ember"></span>
+          <span class="label text-mute">Recent Work · 03</span>
+        </div>
+        <h2
+          class="display-serif mt-5 text-[clamp(2.25rem,5.6vw,4.75rem)] font-light leading-[1] tracking-[-0.025em] text-paper"
+        >
+          Cars that left<br />
+          <em class="not-italic italic text-ember/90">better than new.</em>
+        </h2>
+      </div>
+      <div class="md:col-span-5 md:text-right">
+        <p class="max-w-md text-paper/70 md:ml-auto">
+          A rolling selection of recent work. Every job documented —
+          before, during, after — and shared with the owner. Tap any
+          tile for the story.
+        </p>
+      </div>
+    </div>
+
+    <!-- Masonry grid -->
+    <div class="reveal mt-14 grid auto-rows-[180px] grid-cols-1 gap-3 md:mt-20 md:grid-cols-12 md:gap-4 md:auto-rows-[220px]">
+      {
+        pieces.map((p) => (
+          <figure
+            class={`group relative overflow-hidden rounded-sm bg-ink-soft ${p.span} col-span-1 row-span-2`}
+          >
+            <img
+              src={p.src}
+              alt={p.alt}
+              class="size-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
+              loading="lazy"
+            />
+            <div
+              class="pointer-events-none absolute inset-0"
+              style="background: linear-gradient(180deg, transparent 40%, rgba(10,11,13,0.85) 100%);"
+            />
+            <figcaption class="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5 md:p-6">
+              <div>
+                <div class="label text-ember">{p.time}</div>
+                <div class="display-serif mt-1 text-base leading-tight text-paper md:text-lg">
+                  {p.caption}
+                </div>
+              </div>
+              <span class="inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-paper/20 text-paper opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:border-ember group-hover:opacity-100 md:-translate-x-1">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M4 7h6M8 4l3 3-3 3" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+  </div>
+</section>
